@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Milk Pocket Sales - Shop Summary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo-title">
+    <img src="image/OIP.webp" alt="Aavin Logo" class="logo">
+    <h1>AAVIN MILK SHOP</h1>
+  </div>
+    <div class="header-controls">
+      <label for="summaryDate">Select Date:</label>
+      <input type="date" id="summaryDate" />
+    </div>
+  </header>
+<button onclick="saveDailyData()">💾 Save Data</button>
+
+  <main>
+    <table id="shopTable">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Shop Name</th>
+          <th>Delight 200ml</th>
+          <th>Delight 500ml</th>
+          <th>Premium 500ml</th>
+          <th>Premium 1L</th>
+          <th>Curd 200ml</th>
+          <th>Curd 500ml</th>
+          <th>Total Amount</th>
+          <th>Collected Amount</th>
+          <th>Remaining Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Shops 1–10 will be inserted here -->
+      </tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

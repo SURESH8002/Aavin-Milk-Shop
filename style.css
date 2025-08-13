@@ -1,0 +1,140 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap');
+
+/* Global Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+/* Header Styling */
+header {
+  background: linear-gradient(90deg, #2563eb, #1e3a8a);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  height: 50px;
+  width: auto;
+}
+
+header h1 {
+  text-align: left; /* aligned with logo */
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  color: #fff;
+  margin: 0;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+}
+
+
+.header-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.5rem;
+  justify-content: center;
+  width: 100%;
+}
+
+.header-controls input,
+.header-controls button {
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+}
+
+.header-controls input[type="date"] {
+  background: white;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.header-controls button {
+  background: #facc15;
+  color: #1f2937;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.header-controls button:hover {
+  background: #eab308;
+}
+
+/* Table Styling */
+table {
+  width: 98%;
+  margin: 1.5rem auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+thead {
+  background: #e5e7eb;
+}
+
+th {
+  padding: 0.7rem;
+  font-weight: 600;
+  color: #111827;
+  background: #f3f4f6;
+}
+
+td {
+  border: 1px solid #e5e7eb;
+  padding: 0.6rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+tfoot tr {
+  font-weight: bold;
+  background: #fef3c7;
+}
+
+/* Inputs inside table */
+input[type="number"],
+input[type="text"],
+input[type="date"] {
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  padding: 0.25rem;
+  font-size: 0.9rem;
+  width: 80px;
+}
+
+input[type="text"] {
+  width: 120px;
+  text-align: left;
+}
+
+input[type="number"] {
+  text-align: right;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.4);
+}
